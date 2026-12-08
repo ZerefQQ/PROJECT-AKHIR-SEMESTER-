@@ -8,7 +8,7 @@
 - **Kelas:** TI 02
 - **Mata Kuliah:** Dasar-Dasar Pemrograman (KMIE11002TI)
 - **Dosen Pengampu:** Pudy Prima, S.T., M.Kom.
-- **Tautan Aplikasi (Deploy):** `https://gymlog-kelompok22.streamlit.app`
+- **Tautan Aplikasi (Deploy):** `https://gymlog-kelompok22-ti02.streamlit.app`
 
 ## Pembagian Peran Anggota
 | No | Nama Anggota | NIM | Peran | Bagian yang Dikerjakan |
